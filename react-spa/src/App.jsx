@@ -1,4 +1,4 @@
-import {Route, Routes, Link} from "react-router";
+import {Route, Routes} from "react-router";
 
 import MainLayout from "./Layouts/MainLayout";
 
